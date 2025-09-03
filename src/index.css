@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Blob Animation */
+@keyframes blob {
+  0%, 100% { border-radius: 40% 60% 50% 50% / 50% 40% 60% 50%; }
+  33% { border-radius: 50% 40% 60% 50% / 40% 60% 50% 50%; }
+  66% { border-radius: 60% 50% 50% 40% / 50% 50% 40% 60%; }
+}
+
+.animate-blob {
+  animation: blob 20s infinite;
+}
